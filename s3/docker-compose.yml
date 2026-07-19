@@ -1,0 +1,17 @@
+services:
+  seaweedfs:
+    image: chrislusf/seaweedfs:4.20
+    container_name: seaweedfs
+    restart: unless-stopped
+    ports:
+      - "8333:8333"   # S3 API
+      - "8888:8888"   # Filer UI
+      - "9333:9333"   # Master UI
+    volumes:
+      - ./seaweed-data:/data
+      - ./seaweed-s3.json:/etc/seaweedfs/s3.json:ro
+    command: >
+      server
+      -dir=/data
+      -s3
+      -s3.config=/etc/seaweedfs/s3.json

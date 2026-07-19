@@ -1,0 +1,49 @@
+.user-workshop-sections-cell__content {
+    min-width: 220px;
+    padding: 2px 0;
+}
+
+.user-workshop-sections-cell__title {
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.user-workshop-sections-cell__list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.user-workshop-sections-cell__item {
+    line-height: 1.4;
+}
+
+.user-workshop-sections-cell__button {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 2px 8px;
+    border-radius: 8px;
+    border: none;
+    background: transparent;
+    color: #1f2937;
+    line-height: 1.4;
+    cursor: pointer;
+    max-width: 100%;
+    transition: all 0.18s ease;
+}
+
+.user-workshop-sections-cell__button:hover {
+    background: rgba(24, 144, 255, 0.1);
+    color: #1677ff;
+}
+
+.user-workshop-sections-cell__label {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.user-workshop-sections-cell__icon {
+    font-size: 10px;
+}

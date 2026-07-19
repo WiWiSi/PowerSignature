@@ -1,0 +1,47 @@
+.devices-form {
+    min-height: calc(100vh - 148px);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.devices-form__metrics-row {
+    flex: 0 0 auto;
+}
+
+.devices-form__main-row {
+    flex: 1;
+    min-height: 0;
+}
+
+.devices-form__main-col {
+    display: flex;
+    min-height: 0;
+}
+
+.devices-form__panel-motion {
+    width: 100%;
+    height: 100%;
+}
+
+.devices-form__right-stack {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.equipment-shop-filter-dropdown .ant-table-filter-dropdown-checkall {
+    display: none !important;
+}
+
+@media (max-width: 1199px) {
+    .devices-form {
+        min-height: auto;
+    }
+
+    .devices-form__main-row {
+        flex: 0 0 auto;
+    }
+}

@@ -1,0 +1,11 @@
+.pytest_cache/
+.tmp/
+.venv/
+__pycache__/
+test-results/
+tests/
+*.pyc
+*.pyo
+*.pyd
+.coverage
+

@@ -1,0 +1,113 @@
+.users-form {
+    height: calc(100vh - 148px);
+}
+
+.users-form__card {
+    border-radius: 24px;
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
+    height: 100%;
+    border: 1px solid rgba(15, 23, 42, 0.06);
+    background: linear-gradient(180deg, #ffffff 0%, #fbfdff 100%);
+}
+
+.users-form__card-body {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 20px;
+}
+
+.users-form__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.users-form__header-text {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.users-form__title {
+    margin: 0 !important;
+}
+
+.users-form__toolbar {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+    padding-top: 2px;
+}
+
+.users-form__search {
+    flex: 2 1 440px;
+    min-width: 280px;
+    max-width: 620px;
+}
+
+.users-form__role {
+    flex: 0 1 200px;
+    min-width: 170px;
+    max-width: 220px;
+}
+
+.users-form__sections {
+    flex: 1 1 280px;
+    min-width: 220px;
+    max-width: 360px;
+}
+
+.users-form__full-width {
+    width: 100%;
+}
+
+.users-form__reset-button {
+    border-style: dashed;
+}
+
+.users-form__reset-button--active {
+    opacity: 0.92;
+}
+
+.users-form__reset-button--inactive {
+    opacity: 0.58;
+}
+
+.users-form__table-shell {
+    flex: 1;
+    min-height: 0;
+    border-radius: 16px;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    background: #ffffff;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8), 0 4px 14px rgba(15, 23, 42, 0.04);
+    padding: 8px;
+}
+
+.users-form__row {
+    cursor: pointer;
+}
+
+.users-form__last-name-cell {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.users-form__numeric-text {
+    font-variant-numeric: tabular-nums;
+}
+
+.users-form__footer {
+    border-top: 1px solid rgba(5, 5, 5, 0.08);
+    padding-top: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}

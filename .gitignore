@@ -1,0 +1,88 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+tmp_*.txt
+.tmp/
+logs/
+
+# IDE and OS metadata
+.idea/
+.vscode/
+*.suo
+*.user
+*.DotSettings.user
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# .NET
+**/bin/
+**/obj/
+**/artifacts/
+**/.dotnet/
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# Node.js / Vite
+**/node_modules/
+front/dist/
+front/dist-ssr/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+PSAnalysis/test-results/
+
+# STM32CubeIDE / embedded build output
+STMTEST2/**/Debug/
+STMTEST2/**/Release/
+STMTEST2/**/.settings/
+STMTEST2/**/.metadata/
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.o
+*.d
+*.su
+*.cyclo
+
+# Local service state and database dumps
+s3/seaweed-data/
+deploy/postgres/init/*.sql
+deploy/postgres/init/*.sql.gz
+deploy/postgres/init/*.dump
+deploy/postgres/init/*.backup
+!deploy/postgres/init/README.md
+
+# Docker override files are machine-specific
+docker-compose.override.yml
+docker-compose.override.yaml

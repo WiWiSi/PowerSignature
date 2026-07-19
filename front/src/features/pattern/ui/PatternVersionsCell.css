@@ -1,0 +1,55 @@
+﻿.pattern-versions-cell__content {
+    min-width: 260px;
+    max-width: 380px;
+    padding: 2px 0;
+}
+
+.pattern-versions-cell__title {
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.pattern-versions-cell__list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    max-height: 260px;
+    overflow-y: auto;
+}
+
+.pattern-versions-cell__item {
+    line-height: 1.4;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.pattern-versions-cell__button {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 2px 8px;
+    border-radius: 8px;
+    border: none;
+    background: transparent;
+    color: #1f2937;
+    line-height: 1.4;
+    cursor: pointer;
+    max-width: 100%;
+    transition: all 0.18s ease;
+}
+
+.pattern-versions-cell__button:hover {
+    background: rgba(24, 144, 255, 0.1);
+    color: #1677ff;
+}
+
+.pattern-versions-cell__label {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.pattern-versions-cell__icon {
+    font-size: 10px;
+}

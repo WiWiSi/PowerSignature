@@ -1,0 +1,189 @@
+﻿.pattern-form {
+    height: calc(100vh - 148px);
+}
+
+.pattern-form__card {
+    border-radius: 24px;
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
+    height: 100%;
+    border: 1px solid rgba(15, 23, 42, 0.06);
+    background: linear-gradient(180deg, #ffffff 0%, #fbfdff 100%);
+}
+
+.pattern-form__card-body {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 20px;
+}
+
+.pattern-form__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.pattern-form__header-text {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.pattern-form__title {
+    margin: 0 !important;
+}
+
+.pattern-form__toolbar {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+    padding-top: 2px;
+}
+
+.pattern-form__search {
+    flex: 2 1 440px;
+    min-width: 280px;
+    max-width: 620px;
+}
+
+.pattern-form__status {
+    flex: 0 1 200px;
+    min-width: 170px;
+    max-width: 220px;
+}
+
+.pattern-form__date-range {
+    flex: 1 1 300px;
+    min-width: 260px;
+    max-width: 360px;
+}
+
+.pattern-form__full-width {
+    width: 100%;
+}
+
+.pattern-form__reset-button {
+    border-style: dashed;
+}
+
+.pattern-form__reset-button--active {
+    opacity: 0.92;
+}
+
+.pattern-form__reset-button--inactive {
+    opacity: 0.58;
+}
+
+.pattern-form__table-shell {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    border-radius: 16px;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    background: #ffffff;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8), 0 4px 14px rgba(15, 23, 42, 0.04);
+    padding: 8px;
+}
+
+.pattern-form__table-shell .ant-table-wrapper {
+    height: 100%;
+}
+
+.pattern-form__table-shell .ant-spin-nested-loading,
+.pattern-form__table-shell .ant-spin-container,
+.pattern-form__table-shell .ant-table,
+.pattern-form__table-shell .ant-table-container {
+    height: 100%;
+}
+
+.pattern-form__row {
+    cursor: pointer;
+}
+
+.pattern-form__workshop-subtitle {
+    font-size: 12px;
+    color: #64748b;
+}
+
+.pattern-form__numeric-text {
+    font-variant-numeric: tabular-nums;
+}
+
+.pattern-form__footer {
+    margin-top: auto;
+    border-top: 1px solid rgba(5, 5, 5, 0.08);
+    padding-top: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.pattern-form__chart-scroll {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 4px;
+}
+
+.pattern-form__chart-canvas {
+    min-width: 100%;
+}
+
+.pattern-form__chart-toolbar {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.pattern-form__chart-controls-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.pattern-form__chart-controls {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 10px;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    border-radius: 999px;
+    background: rgba(248, 250, 252, 0.92);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.pattern-form__chart-controls .ant-segmented {
+    font-size: 12px;
+}
+
+.pattern-form__chart-controls .ant-segmented-item {
+    min-width: 0;
+}
+
+.pattern-form__chart-scale-label {
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+@media (max-width: 767px) {
+    .pattern-form__chart-controls-wrap {
+        width: 100%;
+    }
+
+    .pattern-form__chart-controls {
+        width: 100%;
+        justify-content: space-between;
+        border-radius: 16px;
+    }
+}

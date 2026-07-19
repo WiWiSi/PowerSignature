@@ -1,0 +1,12 @@
+.git/
+.idea/
+.dotnet/
+.tmp/
+artifacts/
+**/bin/
+**/obj/
+server.err.log
+server.err.swagger.log
+server.out.log
+server.out.swagger.log
+

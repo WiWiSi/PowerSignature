@@ -1,0 +1,14 @@
+.workshop-sections-tree-select {
+    width: 100%;
+}
+
+.workshop-sections-tree-select__counter {
+    color: rgba(0, 0, 0, 0.88);
+}
+
+.workshop-sections-tree-select__popup {
+    max-height: 360px;
+    overflow: auto;
+    padding-top: 4px;
+    padding-bottom: 4px;
+}

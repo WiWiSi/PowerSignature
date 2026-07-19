@@ -1,0 +1,53 @@
+.log-form {
+    height: calc(100vh - 148px);
+}
+
+.log-form__card {
+    border-radius: 22px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    height: 100%;
+}
+
+.log-form__card .ant-card-body {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.log-form__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.log-form__filters {
+    margin-bottom: 2px;
+}
+
+.log-form__table-shell {
+    flex: 1;
+    min-height: 0;
+    border-radius: 16px;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    background: #ffffff;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8), 0 4px 14px rgba(15, 23, 42, 0.04);
+    padding: 8px;
+}
+
+.log-form__footer {
+    margin-top: auto;
+    border-top: 1px solid rgba(5, 5, 5, 0.08);
+    padding-top: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.log-form__numeric-text {
+    font-variant-numeric: tabular-nums;
+}
